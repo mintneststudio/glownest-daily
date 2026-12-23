@@ -44,3 +44,24 @@ footer h4{color:#fff;margin:0 0 10px}footer a{display:block;color:#ddd;font-size
 @media(max-width:760px){.hicons{display:none}.hero h1{font-size:30px}.prod{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:10px}.card img{height:170px}
 .bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;justify-content:space-around;padding:9px 0;font-size:11px;z-index:60}
 body{padding-bottom:56px}}
+
+/* Upgrade 2026-12-23: Zoe hero, bigger cards, prominent Amazon buttons */
+.hero-zoe{background:linear-gradient(135deg,#1b1035,#4a1942 55%,#7a2e4d);color:#fff;padding:0;overflow:hidden}
+.hero-zoe-in{max-width:1240px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero-zoe-txt{padding:44px 28px}.hero-zoe-txt h1{font-family:Georgia,serif;font-size:44px;line-height:1.12;margin:8px 0 12px}
+.hero-zoe-txt p{color:#f3dbe7;line-height:1.6;max-width:560px}.eyebrow{letter-spacing:2px;font-size:12px;font-weight:700;color:#febd69;text-transform:uppercase}
+.hero-zoe img{width:100%;height:520px;object-fit:cover;object-position:top;display:block}
+.btn-big{padding:15px 26px;font-size:17px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid #fff}
+.grid{grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:20px}
+.card{border-radius:14px;padding:18px}.card img{height:330px;border-radius:10px}
+.card h3{font-size:18px}.card p{font-size:14px}
+.card .btn,.buybox .btn{padding:15px 18px;font-size:16px;box-shadow:0 3px 10px rgba(247,202,0,.45)}
+.why{font-size:13px;color:#37475a;background:#fff7e6;border-left:3px solid #febd69;padding:8px 10px;border-radius:6px;margin:0 0 12px;line-height:1.45}
+.season{background:linear-gradient(135deg,#131921,#232f3e);color:#fff;border-radius:14px;padding:26px;margin:18px 0}
+.season h2{color:#febd69}.season p{color:#e8e8e8;line-height:1.6}
+.valentine{background:linear-gradient(135deg,#fff0f5,#ffe4ec);border-radius:14px;padding:26px;margin:18px 0;text-align:center}
+.valentine h2{font-family:Georgia,serif;color:#a4133c}
+img{max-width:100%}
+@media(max-width:760px){.hero-zoe-in{grid-template-columns:1fr}.hero-zoe img{height:380px}.hero-zoe-txt{padding:30px 20px 8px}.hero-zoe-txt h1{font-size:32px}
+.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card{padding:12px}.card img{height:215px}.card h3{font-size:15px}.card .btn{padding:13px 8px;font-size:14px}}
