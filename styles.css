@@ -65,3 +65,34 @@ body{padding-bottom:56px}}
 img{max-width:100%}
 @media(max-width:760px){.hero-zoe-in{grid-template-columns:1fr}.hero-zoe img{height:380px}.hero-zoe-txt{padding:30px 20px 8px}.hero-zoe-txt h1{font-size:32px}
 .grid{grid-template-columns:repeat(2,1fr);gap:12px}.card{padding:12px}.card img{height:215px}.card h3{font-size:15px}.card .btn{padding:13px 8px;font-size:14px}}
+
+/* Magazine/blog redesign 2026-12-24 */
+body.magazine{background:#fdf8f5;color:#2b2118;font-family:Georgia,'Times New Roman',serif}
+.mag-header{background:#fff;color:#2b2118;text-align:center;padding:26px 16px 14px;position:static;border-bottom:1px solid #f0e2d8}
+.mag-header .logo{font-size:38px;color:#2b2118}.mag-header .logo span{color:#c2547a}
+.tagline{margin:6px 0 0;color:#8a7466;font-size:14px;font-style:italic}
+.mag-nav{background:#fff;color:#2b2118;justify-content:center;border-bottom:2px solid #2b2118;font-family:Arial,sans-serif;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.mag-nav a{padding:4px 2px}.mag-nav a:hover{color:#c2547a;text-decoration:none}
+.featured{background:linear-gradient(135deg,#fff5ee,#ffeef4);padding:28px 16px}
+.featured-in{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.featured img{width:100%;height:460px;object-fit:cover;object-position:top;border-radius:16px}
+.featured-txt h1{font-size:40px;line-height:1.15;margin:10px 0}
+.featured-txt p{color:#5c4a3d;line-height:1.65;font-size:17px}
+.cat-tag{display:inline-block;background:#c2547a;color:#fff;font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 12px;border-radius:20px}
+.mag-wrap{margin-top:10px;max-width:1100px}
+.zoe-intro{display:flex;gap:22px;align-items:center;background:#fff;border:1px solid #f0e2d8;border-radius:16px;padding:22px;margin:22px 0}
+.zoe-intro img{width:150px;height:180px;object-fit:cover;object-position:top;border-radius:12px;flex:none}
+.zoe-intro h2{margin:0 0 8px}.zoe-intro p{color:#5c4a3d;line-height:1.65;margin:0 0 8px}
+.zoe-intro a{color:#c2547a;font-weight:700}
+.mag-section{margin:34px 0}.sec-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #2b2118;padding-bottom:8px;margin-bottom:18px}
+.sec-head h2{margin:0;font-size:28px}.sec-head a{color:#c2547a;font-family:Arial,sans-serif;font-size:13px;font-weight:700}
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post-card{background:#fff;border:1px solid #f0e2d8;border-radius:14px;overflow:hidden}
+.post-card img{width:100%;height:240px;object-fit:cover;display:block}
+.post-card .cat-tag{margin:14px 16px 0}
+.post-card h3{font-size:19px;line-height:1.35;margin:10px 16px 6px}
+.post-card p{color:#6b584a;font-size:14px;line-height:1.55;margin:0 16px 10px;font-family:Arial,sans-serif}
+.readmore{display:block;margin:0 16px 16px;color:#c2547a;font-family:Arial,sans-serif;font-size:13px;font-weight:700}
+.newsletter{background:linear-gradient(135deg,#2b2118,#4a2c3a);color:#fff;text-align:center;border-radius:16px;padding:36px 20px;margin:36px 0}
+.newsletter h2{margin:0 0 10px}.newsletter p{color:#ecd9e0;line-height:1.6;max-width:520px;margin:0 auto 18px}
+@media(max-width:760px){.featured-in{grid-template-columns:1fr}.featured img{height:360px}.featured-txt h1{font-size:30px}.post-grid{grid-template-columns:1fr}.post-card img{height:260px}.zoe-intro{flex-direction:column;text-align:center}.mag-header .logo{font-size:30px}.mag-nav{justify-content:flex-start}}
